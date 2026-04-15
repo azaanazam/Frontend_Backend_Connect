@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="server.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1>Signup</h1>
+
+        <form action="/add-user" method="POST">
+
+            <input name="name" type="text" placeholder="Enter Name" required>
+            <input name="email" type="email" placeholder="Enter Email" required>
+            <input name="password" type="password" placeholder="Enter Password" required>
+            <input name="age" type="number" placeholder="Enter Age" required>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
